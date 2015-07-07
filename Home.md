@@ -1,1 +1,2 @@
-[[Built with Mean.js]]
+* [Meanjs.org](http://meanjs.org/)
+* [[Built with Mean.js]]

@@ -1,1 +1,0 @@
-mongodb://cm-reviews:cmreviews1@ds041144.mongolab.com:41144/cm-reviews-dev

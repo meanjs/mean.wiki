@@ -25,3 +25,8 @@ Reference: https://github.com/commitizen/cz-cli
 ## Native Node Debugger
 
 Update the server debug task to use native Node.js debugger
+
+## Fixes
+
+* nodemon / debug task is monitoring only some files, and not all project files. It's required to edit the assets and make sure all files such as the root server.js are being monitored for debugger.
+

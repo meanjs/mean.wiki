@@ -26,8 +26,34 @@ Reference: https://github.com/commitizen/cz-cli
 
 Update the server debug task to use native Node.js debugger
 
+## Introduce global HTTP statuses
+
+Make use of [node-http-status](https://github.com/wdavidw/node-http-status) library to use standard enums-based status codes.
+
+## Error handler
+
+Generalize the error handler through-out the APIs
+
+## Dynamic expressjs middlewares
+
+Provide the option for anyone to configure and set middlewares through modules (just like we do with routes and the config/ folder)
+
+## Base API URL
+
+Right now all API routes are declared through manual URLs such as:
+
+```
+app.route('/api/users/me').get(users.me);
+```
+
+The `/api` prefix should be a configurable global instead of manually typed for routes.
+
+## API Versioning
+
+Support an API versioning scheme, whether through the URLs (i.e: /api/v1/) or other mechanisms (i.e: header or parameters).
 
 ## Fixes
 
 * nodemon / debug task is monitoring only some files, and not all project files. It's required to edit the assets and make sure all files such as the root server.js are being monitored for debugger.
+
 

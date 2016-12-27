@@ -22,6 +22,8 @@ Remove all the customized eslint config and choose one standard to work with.
 Add config for easy git commits workflow and standards
 Reference: https://github.com/commitizen/cz-cli
 
+* @todo add commitizen as a local devDependency package and use it via npm run-script to commit
+
 ## Native Node Debugger
 
 Update the server debug task to use native Node.js debugger

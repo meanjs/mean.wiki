@@ -26,7 +26,8 @@ Reference: https://github.com/commitizen/cz-cli
 
 ## Native Node Debugger
 
-Update the server debug task to use native Node.js debugger
+* Update the server debug task to use native Node.js debugger
+* Use Node.js DEBUG for app debugging
 
 ## Introduce global HTTP statuses
 

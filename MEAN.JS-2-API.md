@@ -60,6 +60,7 @@ Revamp and refactor all tests:
 * bring in ava and nyc
 * rename all test files from *.tests.js to *.test.js which is more common to glob
 * @todo seek out alternative for supertest
+* @todo currently all tests show up under `tests/*`, consider separating them to their types, such as `test/unit`, `test/integration` etc
 
 ## SequelizeJS
 

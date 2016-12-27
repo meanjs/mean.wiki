@@ -59,6 +59,7 @@ Revamp and refactor all tests:
 * throw mocha, shouldjs and istanbul out
 * bring in ava and nyc
 * rename all test files from *.tests.js to *.test.js which is more common to glob
+* @todo seek out alternative for supertest
 
 ## SequelizeJS
 

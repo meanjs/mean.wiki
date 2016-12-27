@@ -52,6 +52,20 @@ The `/api` prefix should be a configurable global instead of manually typed for 
 
 Support an API versioning scheme, whether through the URLs (i.e: /api/v1/) or other mechanisms (i.e: header or parameters).
 
+## Tests
+
+Revamp and refactor all tests:
+
+* throw mocha, shouldjs and istanbul out
+* bring in ava and nyc
+* rename all test files from *.tests.js to *.test.js which is more common to glob
+
+## SequelizeJS
+
+* enable proper seed database support
+* enable support to force the database seed (called sync) which drops all tables and re-creates
+* enable debugging support. currently sequelizejs spits out queries to the console (shows up on app console and when running tests)
+
 ## Fixes
 
 * nodemon / debug task is monitoring only some files, and not all project files. It's required to edit the assets and make sure all files such as the root server.js are being monitored for debugger.

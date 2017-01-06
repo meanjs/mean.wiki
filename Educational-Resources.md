@@ -6,6 +6,7 @@ The following list is not endorsed by the project contributors but rather provid
 * [Web Application Development with MEAN
 ](https://www.packtpub.com/application-development/web-application-development-mean)
 * [MEAN Blueprints](https://www.packtpub.com/web-development/mean-blueprints)
+* [Mastering MEAN Web Development: Expert Full Stack JavaScript (Video)](https://www.packtpub.com/web-development/mastering-mean-web-development-expert-full-stack-javascript-video)
 
 The MEAN Web Development series was both written by Amos Haviv who is the original creator of MEAN.io and the MEAN.JS project and they provide a great starter book for anyone new to the MEAN stack.
 Robert Onodi is also doing great things in the Romanian/Cluj JavaScript community. His MEAN Blueprints is a good follow-up as it teaches the reader how to build real world applications based on the MEAN stack.
